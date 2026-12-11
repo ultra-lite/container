@@ -78,7 +78,7 @@ class Container implements ContainerInterface
     /**
      * @return bool
      */
-    public function has(string $serviceId)
+    public function has(string $serviceId): bool
     {
         return isset($this->serviceFactories[$serviceId]);
     }
